@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Dashboard</h2>
+
+    <label for="pdfFile">Selecionar PDF:</label>
+    <input type="file" id="pdfFile" accept="application/pdf" aria-label="Selecionar arquivo PDF">
+    <button onclick="uploadPDF()" aria-label="Enviar arquivo PDF">Enviar PDF</button>
+
+    <h3>Meus PDFs</h3>
+    <ul id="pdfList"></ul>
+
+    <button class="logout" onclick="logout()" aria-label="Fazer logout">Sair</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
